@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Application: Oxygen Not Included\n"
+"Project-Id-Version: BetterRadPill 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.NAME"
+msgid "Pill swallow time (s)"
+msgstr "Schluckdauer (s)"
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.TOOLTIP"
+msgid "How many seconds a Duplicant spends swallowing a Rad Pill. The base game uses 10 seconds."
+msgstr "Wie viele Sekunden ein Duplikant zum Schlucken einer Strahlenpille braucht. Im Grundspiel sind es 10 Sekunden."
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.THRESHOLD_PREFIX"
+msgid "Rad Pills At:"
+msgstr "Strahlenpillen ab:"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.UNITS"
+msgid "Rads"
+msgstr "Rad"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP"
+msgid "Duplicants only take a Rad Pill once they have at least {Rads}."
+msgstr "Duplikanten nehmen eine Strahlenpille erst ab {Rads}."
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP_DISABLED"
+msgid "Rad Pill threshold disabled: Duplicants take Rad Pills at any radiation level."
+msgstr "Schwelle deaktiviert: Duplikanten nehmen Strahlenpillen bei jeder Strahlenbelastung."
+
+msgctxt "RadPillThreshold.STRINGS.PRECONDITIONS.BELOW_RAD_THRESHOLD"
+msgid "Not enough rads for a Rad Pill (threshold set in the Radiation Overlay)"
+msgstr "Nicht genug Rad für eine Strahlenpille (Schwelle in der Strahlungsansicht eingestellt)"

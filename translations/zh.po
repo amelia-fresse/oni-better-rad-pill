@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Application: Oxygen Not Included\n"
+"Project-Id-Version: BetterRadPill 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.NAME"
+msgid "Pill swallow time (s)"
+msgstr "服药时间（秒）"
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.TOOLTIP"
+msgid "How many seconds a Duplicant spends swallowing a Rad Pill. The base game uses 10 seconds."
+msgstr "复制人吞服基础辐射药丸所需的秒数。原版游戏为 10 秒。"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.THRESHOLD_PREFIX"
+msgid "Rad Pills At:"
+msgstr "服用辐射药丸于："
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.UNITS"
+msgid "Rads"
+msgstr "拉德"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP"
+msgid "Duplicants only take a Rad Pill once they have at least {Rads}."
+msgstr "复制人只有在辐射量达到 {Rads} 时才会服用基础辐射药丸。"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP_DISABLED"
+msgid "Rad Pill threshold disabled: Duplicants take Rad Pills at any radiation level."
+msgstr "辐射药丸阈值已禁用：复制人在任何辐射水平下都会服用基础辐射药丸。"
+
+msgctxt "RadPillThreshold.STRINGS.PRECONDITIONS.BELOW_RAD_THRESHOLD"
+msgid "Not enough rads for a Rad Pill (threshold set in the Radiation Overlay)"
+msgstr "辐射量不足，无需服用基础辐射药丸（阈值在辐射概览中设置）"

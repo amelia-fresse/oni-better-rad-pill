@@ -1,0 +1,36 @@
+msgid ""
+msgstr ""
+"Application: Oxygen Not Included\n"
+"Project-Id-Version: BetterRadPill 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ja\n"
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.NAME"
+msgid "Pill swallow time (s)"
+msgstr "服用時間（秒）"
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.TOOLTIP"
+msgid "How many seconds a Duplicant spends swallowing a Rad Pill. The base game uses 10 seconds."
+msgstr "複製人間が放射線薬を飲み込むのにかかる秒数です。通常のゲームでは 10 秒です。"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.THRESHOLD_PREFIX"
+msgid "Rad Pills At:"
+msgstr "放射線薬の服用："
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.UNITS"
+msgid "Rads"
+msgstr "ラド"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP"
+msgid "Duplicants only take a Rad Pill once they have at least {Rads}."
+msgstr "複製人間は {Rads} 以上になったときだけ放射線薬を服用します。"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP_DISABLED"
+msgid "Rad Pill threshold disabled: Duplicants take Rad Pills at any radiation level."
+msgstr "しきい値は無効です：複製人間は放射線量に関係なく放射線薬を服用します。"
+
+msgctxt "RadPillThreshold.STRINGS.PRECONDITIONS.BELOW_RAD_THRESHOLD"
+msgid "Not enough rads for a Rad Pill (threshold set in the Radiation Overlay)"
+msgstr "放射線薬を服用するにはラドが足りません（しきい値は放射線オーバーレイで設定）"

@@ -1,0 +1,27 @@
+<Project>
+  <!-- Merge PLib into the mod DLL (PLib must not ship as a separate DLL). Runs for every configuration. -->
+  <Target Name="ILRepacker" AfterTargets="Build">
+    <ItemGroup>
+      <InputAssemblies Include="$(TargetPath)" />
+      <InputAssemblies Include="@(ReferencePath)" Condition="'%(Filename)' == 'PLib'" />
+      <LibraryPath Include="$(GameManaged)" />
+    </ItemGroup>
+    <ILRepack Parallel="true"
+              Internalize="false"
+              InputAssemblies="@(InputAssemblies)"
+              LibraryPath="@(LibraryPath)"
+              TargetKind="Dll"
+              OutputFile="$(TargetPath)" />
+    <Delete Files="$(TargetDir)PLib.dll;$(TargetDir)PLib.xml" />
+  </Target>
+
+  <Target Name="DeployMod" AfterTargets="ILRepacker" Condition="'$(DeployMod)' == 'true'">
+    <Copy SourceFiles="$(TargetPath);$(TargetDir)mod.yaml;$(TargetDir)mod_info.yaml;$(TargetDir)preview.png"
+          DestinationFolder="$(DeployFolder)" />
+    <ItemGroup>
+      <DeployTranslations Include="$(TargetDir)translations/*.po" />
+    </ItemGroup>
+    <Copy SourceFiles="@(DeployTranslations)" DestinationFolder="$(DeployFolder)/translations" />
+    <Message Importance="high" Text="BetterRadPill deployed to $(DeployFolder)" />
+  </Target>
+</Project>
