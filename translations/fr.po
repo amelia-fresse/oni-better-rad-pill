@@ -7,14 +7,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: fr\n"
 
-msgctxt "RadPillThreshold.STRINGS.OPTIONS.RADS.NAME"
-msgid "Rad threshold"
-msgstr "Seuil de radiation"
-
-msgctxt "RadPillThreshold.STRINGS.OPTIONS.RADS.TOOLTIP"
-msgid "How many rads a Duplicant must have before taking a Rad Pill.\n100 / 300 / 600 rads = minor / major / extreme sickness, 900 = incapacitated."
-msgstr "Nombre de rads qu'un Duplicant doit avoir avant de prendre une pilule anti-radiations.\n100 / 300 / 600 rads = maladie légère / grave / extrême, 900 = incapacité."
-
 msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.NAME"
 msgid "Pill swallow time (s)"
 msgstr "Temps d'ingestion (s)"
@@ -23,6 +15,22 @@ msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.TOOLTIP"
 msgid "How many seconds a Duplicant spends swallowing a Rad Pill. The base game uses 10 seconds."
 msgstr "Nombre de secondes qu'un Duplicant passe à avaler une pilule anti-radiations. Le jeu de base utilise 10 secondes."
 
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.THRESHOLD_PREFIX"
+msgid "Rad Pills At:"
+msgstr "Pilules anti-radiations à :"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.UNITS"
+msgid "Rads"
+msgstr "Rads"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP"
+msgid "Duplicants only take a Rad Pill once they have at least {Rads}."
+msgstr "Les Duplicants ne prennent une pilule anti-radiations qu'à partir de {Rads}."
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP_DISABLED"
+msgid "Rad Pill threshold disabled: Duplicants take Rad Pills at any radiation level."
+msgstr "Seuil désactivé : les Duplicants prennent des pilules anti-radiations quel que soit leur niveau de radiation."
+
 msgctxt "RadPillThreshold.STRINGS.PRECONDITIONS.BELOW_RAD_THRESHOLD"
-msgid "Not enough rads for a Rad Pill (threshold: {0})"
-msgstr "Pas assez de rads pour une pilule anti-radiations (seuil : {0})"
+msgid "Not enough rads for a Rad Pill (threshold set in the Radiation Overlay)"
+msgstr "Pas assez de rads pour une pilule anti-radiations (seuil réglé dans la vue Radiation)"

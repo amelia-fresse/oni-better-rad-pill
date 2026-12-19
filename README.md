@@ -8,9 +8,11 @@ An Oxygen Not Included mod for the **Spaced Out!** DLC that stops duplicants fro
 
 By default, a duplicant takes a Rad Pill as soon as one is available, even with only a few rads. This mod adds:
 
-- **Rad threshold**: duplicants only take a Rad Pill once their radiation reaches a set level. The default is 33 rads, and the range is 0 to 900.
+- **Rad threshold**: duplicants only take a Rad Pill once their radiation reaches a set level, from 0 to 900 rads (default 75). It is set per save in the **Radiation Overlay** legend, like the disinfect threshold in the Germ Overlay, and can be switched off there.
 - **Pill swallow time**: how long duplicants spend swallowing a Rad Pill, from 1 to 10 seconds. The default is 1 second; the base game uses 10.
-- **Clear errand status**: when a duplicant skips a Rad Pill because of the threshold, the pill's errands panel and its hover text say so: *"Not enough rads for a Rad Pill (threshold: …)"*, with the configured threshold.
+- **Clear errand status**: when a duplicant skips a Rad Pill because of the threshold, the pill's errands panel and its hover text say so: *"Not enough rads for a Rad Pill (threshold set in the Radiation Overlay)"*.
+
+![Rad Pill threshold in the Radiation Overlay](workshop/radiation-overlay.png)
 
 For reference, radiation sickness begins at:
 
@@ -25,7 +27,9 @@ Only the basic Rad Pill is affected. Other medicine works as in the base game.
 
 ## Settings
 
-Open **Mods** from the main menu and click the options button next to *Better Rad Pill*. Settings are saved in `config.json` in the mod's folder and take effect the next time a save is loaded.
+**Rad threshold**: open the Radiation Overlay in game and use the slider or number field in its legend. The value is stored in each save. A save loaded with the mod for the first time starts at the `Rads` value in `config.json` (75 unless you changed the threshold in an earlier version).
+
+**Pill swallow time**: open **Mods** from the main menu and click the options button next to *Better Rad Pill*. It is saved in `config.json` in the mod's folder and takes effect the next time a save is loaded.
 
 Settings from version 1.0 are converted automatically: "Faster animation" on becomes 1 second, off becomes 10 seconds.
 
@@ -37,7 +41,8 @@ Available in English, Simplified Chinese, Korean and Russian (the game's officia
 
 - Requires the Spaced Out! DLC.
 - Built for game version U60 (build 766861) or later.
-- Uses [Harmony](https://github.com/pardeike/Harmony) postfix patches on the `TakeMedicineChore` constructor, `MedicinalPillWorkable.OnSpawn` and `Game.OnPrefabInit`. It only adds to the base game's behaviour, so other mods that patch these should still work alongside it.
+- Uses [Harmony](https://github.com/pardeike/Harmony) patches on the `TakeMedicineChore` constructor, `MedicinalPillWorkable.OnSpawn`, `Game.OnPrefabInit`, `SaveGame.OnPrefabInit` and `OverlayLegend.OnSpawn`, plus a prefix on `DisinfectThresholdDiagram.Start` that only skips the mod's own copy of that widget. It only adds to the base game's behaviour, so other mods that patch these should still work alongside it.
+- The per-save threshold is stored as an extra component on the save. If the mod is removed, the game skips that data when loading.
 
 ## Building from source
 
@@ -78,6 +83,7 @@ After building, restart the game and enable the mod in the **Mods** menu. If the
 | File                   | Purpose                                         |
 | ---------------------- | ----------------------------------------------- |
 | `BetterRadPill.cs`     | Mod entry point, settings and Harmony patches   |
+| `RadThresholdOverlay.cs` | Per-save threshold and the Radiation Overlay widget |
 | `STRINGS.cs`           | Translatable text (English source)              |
 | `translations/`        | `.po` translations and the `.pot` template      |
 | `BetterRadPill.csproj` | Project file, game references, NuGet packages   |

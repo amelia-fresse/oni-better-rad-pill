@@ -7,14 +7,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: ko\n"
 
-msgctxt "RadPillThreshold.STRINGS.OPTIONS.RADS.NAME"
-msgid "Rad threshold"
-msgstr "방사선 기준치"
-
-msgctxt "RadPillThreshold.STRINGS.OPTIONS.RADS.TOOLTIP"
-msgid "How many rads a Duplicant must have before taking a Rad Pill.\n100 / 300 / 600 rads = minor / major / extreme sickness, 900 = incapacitated."
-msgstr "복제체가 베이직 방사선약을 복용하기 전에 쌓여야 하는 라드 수치입니다.\n100 / 300 / 600 라드 = 경미한 / 주요 / 극심한 방사선병, 900 = 무기력."
-
 msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.NAME"
 msgid "Pill swallow time (s)"
 msgstr "약 복용 시간 (초)"
@@ -23,6 +15,22 @@ msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.TOOLTIP"
 msgid "How many seconds a Duplicant spends swallowing a Rad Pill. The base game uses 10 seconds."
 msgstr "복제체가 베이직 방사선약을 삼키는 데 걸리는 시간(초)입니다. 기본 게임은 10초입니다."
 
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.THRESHOLD_PREFIX"
+msgid "Rad Pills At:"
+msgstr "방사선약 복용 기준:"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.UNITS"
+msgid "Rads"
+msgstr "라드"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP"
+msgid "Duplicants only take a Rad Pill once they have at least {Rads}."
+msgstr "복제체는 {Rads} 이상일 때만 베이직 방사선약을 복용합니다."
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP_DISABLED"
+msgid "Rad Pill threshold disabled: Duplicants take Rad Pills at any radiation level."
+msgstr "방사선약 기준치 비활성화: 복제체가 방사선 수치와 관계없이 베이직 방사선약을 복용합니다."
+
 msgctxt "RadPillThreshold.STRINGS.PRECONDITIONS.BELOW_RAD_THRESHOLD"
-msgid "Not enough rads for a Rad Pill (threshold: {0})"
-msgstr "베이직 방사선약을 복용하기에 라드가 부족함 (기준치: {0})"
+msgid "Not enough rads for a Rad Pill (threshold set in the Radiation Overlay)"
+msgstr "베이직 방사선약을 복용하기에 라드가 부족함 (기준치는 방사선 오버레이에서 설정)"

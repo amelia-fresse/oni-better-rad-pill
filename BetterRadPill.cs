@@ -14,10 +14,10 @@ namespace RadPillThreshold
     {
         public const float VanillaIngestTime = 10f;
 
-        [Option("RadPillThreshold.STRINGS.OPTIONS.RADS.NAME", "RadPillThreshold.STRINGS.OPTIONS.RADS.TOOLTIP")]
-        [Limit(0, 900)]
+        // No longer shown in the options dialog: the threshold is now set per save in the
+        // Radiation Overlay. Kept as the starting value for saves that don't have one yet.
         [JsonProperty]
-        public float Rads { get; set; } = 33f;
+        public float Rads { get; set; } = 75f;
 
         [Option("RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.NAME", "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.TOOLTIP")]
         [Limit(1, 10)]
@@ -69,10 +69,11 @@ namespace RadPillThreshold
 
         public static bool IsBelowThreshold(GameObject dupe)
         {
-            if (dupe == null)
+            var data = RadPillThresholdData.Instance;
+            if (dupe == null || data == null || !data.ThresholdEnabled)
                 return false;
             var rads = Db.Get().Amounts.RadiationBalance.Lookup(dupe);
-            return rads != null && rads.value < BetterRadPills.Settings.Rads;
+            return rads != null && rads.value < data.Threshold;
         }
     }
 
@@ -100,8 +101,7 @@ namespace RadPillThreshold
             __instance.AddPrecondition(new Chore.Precondition
             {
                 id = "BetterRadPill.AboveRadThreshold",
-                description = string.Format(STRINGS.PRECONDITIONS.BELOW_RAD_THRESHOLD.ToString(),
-                    GameUtil.GetFormattedRads(BetterRadPills.Settings.Rads)),
+                description = STRINGS.PRECONDITIONS.BELOW_RAD_THRESHOLD.ToString(),
                 fn = AboveThreshold,
             }, master);
         }

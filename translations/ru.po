@@ -7,14 +7,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: ru\n"
 
-msgctxt "RadPillThreshold.STRINGS.OPTIONS.RADS.NAME"
-msgid "Rad threshold"
-msgstr "Порог радиации"
-
-msgctxt "RadPillThreshold.STRINGS.OPTIONS.RADS.TOOLTIP"
-msgid "How many rads a Duplicant must have before taking a Rad Pill.\n100 / 300 / 600 rads = minor / major / extreme sickness, 900 = incapacitated."
-msgstr "Сколько рад должен накопить дубликант, прежде чем принять таблетку от радиации.\n100 / 300 / 600 рад = слабая / сильная / острая лучевая болезнь, 900 = выведен из строя."
-
 msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.NAME"
 msgid "Pill swallow time (s)"
 msgstr "Время приёма таблетки (сек.)"
@@ -23,6 +15,22 @@ msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.TOOLTIP"
 msgid "How many seconds a Duplicant spends swallowing a Rad Pill. The base game uses 10 seconds."
 msgstr "Сколько секунд дубликант глотает таблетку от радиации. В обычной игре — 10 секунд."
 
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.THRESHOLD_PREFIX"
+msgid "Rad Pills At:"
+msgstr "Таблетки от радиации с:"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.UNITS"
+msgid "Rads"
+msgstr "рад"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP"
+msgid "Duplicants only take a Rad Pill once they have at least {Rads}."
+msgstr "Дубликанты принимают таблетку от радиации только при уровне от {Rads}."
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP_DISABLED"
+msgid "Rad Pill threshold disabled: Duplicants take Rad Pills at any radiation level."
+msgstr "Порог отключён: дубликанты принимают таблетки от радиации при любом уровне радиации."
+
 msgctxt "RadPillThreshold.STRINGS.PRECONDITIONS.BELOW_RAD_THRESHOLD"
-msgid "Not enough rads for a Rad Pill (threshold: {0})"
-msgstr "Недостаточно рад для таблетки от радиации (порог: {0})"
+msgid "Not enough rads for a Rad Pill (threshold set in the Radiation Overlay)"
+msgstr "Недостаточно рад для таблетки от радиации (порог задаётся на схеме радиации)"

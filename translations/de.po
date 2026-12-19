@@ -7,14 +7,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: de\n"
 
-msgctxt "RadPillThreshold.STRINGS.OPTIONS.RADS.NAME"
-msgid "Rad threshold"
-msgstr "Strahlungsschwelle"
-
-msgctxt "RadPillThreshold.STRINGS.OPTIONS.RADS.TOOLTIP"
-msgid "How many rads a Duplicant must have before taking a Rad Pill.\n100 / 300 / 600 rads = minor / major / extreme sickness, 900 = incapacitated."
-msgstr "Wie viele Rad ein Duplikant haben muss, bevor er eine Strahlenpille nimmt.\n100 / 300 / 600 Rad = leichte / schwere / extreme Strahlenkrankheit, 900 = handlungsunfähig."
-
 msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.NAME"
 msgid "Pill swallow time (s)"
 msgstr "Schluckdauer (s)"
@@ -23,6 +15,22 @@ msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.TOOLTIP"
 msgid "How many seconds a Duplicant spends swallowing a Rad Pill. The base game uses 10 seconds."
 msgstr "Wie viele Sekunden ein Duplikant zum Schlucken einer Strahlenpille braucht. Im Grundspiel sind es 10 Sekunden."
 
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.THRESHOLD_PREFIX"
+msgid "Rad Pills At:"
+msgstr "Strahlenpillen ab:"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.UNITS"
+msgid "Rads"
+msgstr "Rad"
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP"
+msgid "Duplicants only take a Rad Pill once they have at least {Rads}."
+msgstr "Duplikanten nehmen eine Strahlenpille erst ab {Rads}."
+
+msgctxt "RadPillThreshold.STRINGS.OVERLAY.TOOLTIP_DISABLED"
+msgid "Rad Pill threshold disabled: Duplicants take Rad Pills at any radiation level."
+msgstr "Schwelle deaktiviert: Duplikanten nehmen Strahlenpillen bei jeder Strahlenbelastung."
+
 msgctxt "RadPillThreshold.STRINGS.PRECONDITIONS.BELOW_RAD_THRESHOLD"
-msgid "Not enough rads for a Rad Pill (threshold: {0})"
-msgstr "Nicht genug Rad für eine Strahlenpille (Schwelle: {0})"
+msgid "Not enough rads for a Rad Pill (threshold set in the Radiation Overlay)"
+msgstr "Nicht genug Rad für eine Strahlenpille (Schwelle in der Strahlungsansicht eingestellt)"
